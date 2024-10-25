@@ -1,0 +1,2 @@
+Descripción General
+Este código está diseñado para controlar una pala mecánica a través de un control de videojuegos (Xbox o PlayStation). La pala mecánica cuenta con 6 motores, 4 sensores de fin de carrera y utiliza un ESP32 para la comunicación y control, un expansor de pines MCP23X17, y controladores de motores DRV8833 para manejar los motores.
